@@ -1,6 +1,6 @@
 module Havoc
 
-go 1.21.0
+go 1.25.0
 
 require (
 	github.com/agext/levenshtein v1.2.3
@@ -21,8 +21,8 @@ require (
 	github.com/spf13/cobra v1.8.1
 	github.com/zclconf/go-cty v1.15.0
 	golang.org/x/crypto v0.27.0
-	golang.org/x/image v0.20.0
-	golang.org/x/text v0.18.0
+	golang.org/x/image v0.38.0
+	golang.org/x/text v0.35.0
 )
 
 require (
